@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Pratik%20Patil&fontSize=60&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20AWS%20%7C%20Terraform%20%7C%20DevOps&descAlignY=58&descSize=18" width="100%" alt="Pratik Patil - Cloud and DevOps Engineer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Pratik%20Patil&fontSize=60&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=AWS%20DevOps%20Engineer%20%20%7C%20Terraform%20%7C%20Docker%20%7C%20Kubernetes&descAlignY=58&descSize=18" width="100%" alt="Pratik Patil - Aws DevOps Engineer"/>
 
 <a href="https://pratikpatil.tech">
   <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&labelColor=0F172A&logo=vercel&logoColor=white" alt="Portfolio"/>
@@ -26,13 +26,14 @@
 ```yaml
 engineer:
   name: "Pratik Zunjarrao Patil"
-  role: "Cloud & DevOps Engineer"
+  role: "Aws DevOps Engineer"
 
   focus:
     - AWS Cloud Infrastructure
     - Infrastructure as Code
     - CI/CD Automation
     - Docker & Kubernetes
+    - Terraform - build, modify, and manage infrastructure
     - Linux & Bash
     - Cloud Networking
     - Monitoring & Observability
@@ -40,7 +41,6 @@ engineer:
 
   currently_learning:
     - Advanced AWS
-    - Terraform
     - Kubernetes
     - GitOps
     - Cloud Architecture
