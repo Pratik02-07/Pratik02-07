@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&labelColor=0F172A&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/pratikpatil007">
-  <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin-icon&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:pratikpatil00004@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&labelColor=0F172A&logo=gmail&logoColor=white" alt="Email"/>
@@ -37,13 +37,13 @@ engineer:
     - Linux & Bash
     - Cloud Networking
     - Monitoring & Observability
-    - Cloud Troubleshooting
 
   currently_learning:
     - Advanced AWS
     - Kubernetes
     - GitOps
     - Cloud Architecture
+    - DevSecOps
 
   philosophy: "Build it. Automate it. Troubleshoot it. Make it repeatable."
 ```
@@ -58,12 +58,11 @@ My engineering approach is simple:
 
 ---
 
-
 ## 🏗️ What I Work With
 
 ### ☁️ Cloud & Infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=flat&logo=aws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 
@@ -79,16 +78,17 @@ My engineering approach is simple:
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
 
-### 📊 Monitoring & Observability
+### 📊 Monitoring, Observability & Networking
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![AWS CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat&logo=amazoncloudwatch&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=Nginx&logoColor=white)
 
-### 🛠️ Build & Code Quality
+### 🛠️ Build, DevSecOps & Code Quality
 
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat&logo=Trivy&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqubeserver&logoColor=white)
 
 ### 🐧 Scripting & Development
 
@@ -99,13 +99,18 @@ My engineering approach is simple:
 ### 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
+![DynamoDB](https://custom-icon-badges.demolab.com/badge/DynamoDB-4053D6?style=flat&logo=aws-dynamodb&logoColor=white)
+
+### 💻 Os
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0wIDMuNDUgOS43NSAyLjEydjkuNDVIMHptMTAuOTUtMS41TDI0IDB2MTEuNTdIMTAuOTV6TTAgMTIuNDVoOS43NXY5LjQ2TDAgMjAuNTh6bTEwLjk1IDBIMjRWMjRsLTEzLjA1LTEuOHoiLz48L3N2Zz4=&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat&logo=Linux&logoColor=white)
 
 ### 🔧 Version Control & Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ---
@@ -114,8 +119,7 @@ My engineering approach is simple:
 
 <div align="center">
 
-<br/><br/>
-
+<!-- <br/><br/> -->
 <a href="https://github.com/Pratik02-07">
   <img src="https://streak-stats.demolab.com?user=Pratik02-07&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
 </a>
@@ -128,9 +132,6 @@ My engineering approach is simple:
 
 <i>"Every system I build is judged by whether it still works at 3 AM under load — not just in the demo."</i>
 
-<br/><br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=120&section=footer" width="100%" alt="Blue wave footer"/>
 
 </div>
-
